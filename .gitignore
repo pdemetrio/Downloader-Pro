@@ -1,0 +1,60 @@
+# ==============================================
+# DADOS SENSÍVEIS - NUNCA SUBIR NO GITHUB
+# ==============================================
+
+# Cookies de autenticação (contém sessão do navegador!)
+cookies.txt
+cookiesi.txt
+*.txt
+
+# Configurações pessoais (contém caminhos locais do seu PC)
+configuracoes.json
+
+# Histórico pessoal de downloads
+historico_downloads.json
+
+# ==============================================
+# ARQUIVOS TEMPORÁRIOS DO PYTHON
+# ==============================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pycache
+
+# ==============================================
+# AMBIENTES VIRTUAIS
+# ==============================================
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# ==============================================
+# BUILDS E DISTRIBUIÇÃO
+# ==============================================
+dist/
+build/
+*.egg-info/
+*.spec
+
+# ==============================================
+# SISTEMA OPERACIONAL
+# ==============================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================================
+# IDEs
+# ==============================================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ==============================================
+# PASTA DE DOWNLOADS (gerada pelo app)
+# ==============================================
+downloads_bot/
